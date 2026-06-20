@@ -1,0 +1,47 @@
+// Company configuration — Laxmi Iron Works
+export const COMPANY = {
+  name: 'Laxmi Iron Works',
+  tagline: 'Precision. Passion. Perfection.',
+  shortDescription: 'Leading fabrication experts trusted by top architects in Ahmedabad. Delivering quality across India since the 1960s.',
+  founded: 1960,
+  phone: '+91 98765 43210',
+  phone2: '+91 80000 12345',
+  email: 'info@laxmiironworks.in',
+  email2: 'sales@laxmiironworks.in',
+  whatsapp: '919876543210',
+  instagram: 'https://www.instagram.com/laxmiironworks',
+  address: {
+    line1: 'Industrial Area, GIDC',
+    line2: 'Ahmedabad – 382445',
+    city: 'Ahmedabad',
+    state: 'Gujarat',
+    country: 'India',
+    pincode: '382445',
+  },
+  mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d235013.67!2d72.68!3d23.02!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e848aba5bd449%3A0x4fcedd11614f6516!2sAhmedabad%2C+Gujarat!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin',
+  social: {
+    facebook: 'https://facebook.com/laxmiironworks',
+    instagram: 'https://instagram.com/laxmiironworks',
+    linkedin: 'https://linkedin.com/company/laxmiironworks',
+    youtube: 'https://youtube.com/@laxmiironworks',
+    twitter: 'https://twitter.com/laxmiironworks',
+  },
+  stats: [
+    { label: 'Years of Legacy', value: 60, suffix: '+' },
+    { label: 'Projects Completed', value: 1200, suffix: '+' },
+    { label: 'Architects Trust Us', value: 200, suffix: '+' },
+    { label: 'Cities Delivered', value: 15, suffix: '+' },
+  ],
+  certifications: [
+    { name: 'ISO 9001:2015', body: 'Quality Management System' },
+    { name: 'BIS Certified', body: 'Bureau of Indian Standards' },
+    { name: 'MSME Registered', body: 'Govt. of India' },
+    { name: 'GST Registered', body: 'Tax Compliant' },
+  ],
+  highlights: [
+    'Trusted by Top Architects in Ahmedabad',
+    'Delivering Quality Across India',
+    'Since the 1960s',
+    'Leading Fabrication Experts',
+  ],
+};
